@@ -22,8 +22,3 @@ Our group focuses on discriminative tasks in image classification, object detect
 | ProDream | Official Code for ''Progressive contour guidance and enhanced three-dimensional prior for consistent text-to-three-dimensional generation'' EAAI 2026| [ProDream](https://github.com/SDUSTVIGroup/ProDream) |
 | DI-CD | Official Code for “DI-CD: A dynamic interaction-based task-specifc framework for industrial and remote sensing change detection” ASEJ 2026 | [DI-CD](https://github.com/SDUSTVIGroup/DI-CD) |
 
-
-## Contact
-
-**SDUST Visual Intelligence Group**  
-Shandong University of Science and Technology
